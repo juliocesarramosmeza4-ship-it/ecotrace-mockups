@@ -1,0 +1,6 @@
+{
+  "name": "EcoTrace IA",
+  "description": "SaaS platform that automates environmental management, calculates carbon footprint via OCR, and serves as an AI consultant for micro and small businesses (Mypes).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
